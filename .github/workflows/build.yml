@@ -10,7 +10,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Estrai progetto
-        run: unzip -o project.zip -d build_dir
+               run: f=$(ls project*.zip | head -n1); unzip -o "$f" -d build_dir
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
